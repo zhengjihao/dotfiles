@@ -1,27 +1,29 @@
-# Claude Code
+# claude code
 
 alias cdsp='claude --dangerously-skip-permissions'
 
-# The Missing Semester
-
-alias bat='batcat'
-
-alias fd='fdfind'
-
-# apt, brew, snap, flatpak
+# apt, snap, homebrew, flatpak
 
 alias gx='sudo apt update && \
-	brew update && \
-	brew upgrade && \
 	sudo apt upgrade -y && \
 	sudo snap refresh && \
+	brew update && \
+	brew upgrade && \
 	tldr --update && \
-	echo success for server && \
-	flatpak update > /dev/null 2>&1 && \
-	echo success for desktop'
+	flatpak update && \
+	echo success!'
 
 # install and remove
 
 alias az='sudo apt install -y ~/下载/*.deb && \
 	rm -f ~/下载/*.deb'
 
+# homebrew
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
+# zoxide
+eval "$(zoxide init bash)"
+
+# default terminal editor
+export EDITOR=vim
+export VISUAL=vim
