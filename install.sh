@@ -30,6 +30,7 @@ if [[ -L "$TARGET" ]] && [[ "$(readlink -f "$TARGET")" == "$(readlink -f "$SOURC
 
 	sleep 1
 	echo '    如果不能正常工作，运行 source ~/.bashrc 以重新加载aliases'
+	sleep 1
 	exit 0
 fi
 
@@ -53,3 +54,4 @@ echo "    软链接：$TARGET -> 源文件：$SOURCE"
 
 sleep 1
 echo '    运行 source ~/.bashrc 以重新加载aliases'
+sleep 1
