@@ -5,9 +5,10 @@ Larry Darrell's dotfiles for Ubuntu 26.04 LTS Desktop. Currently, this repositor
 # 2. How to Install
 
 ```bash
-cd ~
+mkdir -p ~/github/
+cd ~/github/
 git clone https://github.com/zhengjihao/dotfiles.git
-cd ~/dotfiles
+cd ~/github/dotfiles
 ./install.sh
 source ~/.bashrc
 cd ~

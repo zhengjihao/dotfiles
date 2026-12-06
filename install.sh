@@ -20,4 +20,4 @@ ln -s "$SOURCE" "$TARGET"
 
 echo "========== 安装完成 =========="
 echo "========== $TARGET -> $SOURCE =========="
-echo "========== 运行 source ~/.bash_aliases 以重新加载aliases =========="
+echo "========== 运行 source ~/.bashrc 以重新加载aliases =========="

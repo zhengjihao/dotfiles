@@ -1,20 +1,23 @@
-# claude code
+# clash verge
+alias clash='chromium --proxy-server=\
+"http=http://127.0.0.1:7897;\
+https=http://127.0.0.1:7897;\
+socks=socks5://127.0.0.1:7897"'
 
+# claude code
 alias cdsp='claude --dangerously-skip-permissions'
 
 # apt, snap, homebrew, flatpak
-
 alias gx='sudo apt update && \
 	sudo apt upgrade -y && \
 	sudo snap refresh && \
 	brew update && \
 	brew upgrade && \
 	tldr --update && \
-	flatpak update && \
-	echo success!'
+	flatpak update -y && \
+	echo success'
 
 # install and remove
-
 alias az='sudo apt install -y ~/下载/*.deb && \
 	rm -f ~/下载/*.deb'
 
