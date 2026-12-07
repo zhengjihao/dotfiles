@@ -8,14 +8,20 @@ alias clash='chromium --proxy-server=\
 alias cdsp='claude --dangerously-skip-permissions'
 
 # apt, snap, homebrew, flatpak
-alias gx='sudo apt update && \
-	sudo apt upgrade -y && \
-	sudo snap refresh && \
-	brew update && \
-	brew upgrade && \
-	tldr --update && \
-	flatpak update -y && \
-	echo success'
+gx() {
+    sudo apt update &&
+    sudo apt upgrade -y &&
+    sudo snap refresh &&
+    brew update &&
+    brew upgrade &&
+    tldr --update &&
+    if [[ "$(uname -r)" =~ [Mm]icrosoft ]]; then
+	echo 'success(wsl)'
+	return 0
+    fi
+    flatpak update -y &&
+    echo success
+}
 
 # install and remove
 alias az='sudo apt install -y ~/下载/*.deb && \
