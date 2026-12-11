@@ -1,9 +1,3 @@
-# clash verge
-alias clash='chromium --proxy-server=\
-	"http=http://127.0.0.1:7897;\
-	https=http://127.0.0.1:7897;\
-	socks=socks5://127.0.0.1:7897"'
-
 # claude code
 alias cdsp='claude --dangerously-skip-permissions'
 
