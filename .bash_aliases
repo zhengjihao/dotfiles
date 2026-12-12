@@ -1,3 +1,9 @@
+# clash verge
+alias clash='\
+	export https_proxy=http://127.0.0.1:7897 \
+	http_proxy=http://127.0.0.1:7897 \
+	all_proxy=socks5://127.0.0.1:7897'
+
 # claude code
 alias cdsp='claude --dangerously-skip-permissions'
 
@@ -18,7 +24,8 @@ gx() {
 }
 
 # install and remove
-alias az='sudo apt install -y ~/下载/*.deb && \
+alias az='\
+	sudo apt install -y ~/下载/*.deb && \
 	rm -f ~/下载/*.deb'
 
 # homebrew
@@ -30,3 +37,4 @@ eval "$(zoxide init bash)"
 # default terminal editor
 export EDITOR=vim
 export VISUAL=vim
+
