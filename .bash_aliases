@@ -33,5 +33,5 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 eval "$(zoxide init bash)"
 
 # default terminal editor
-export EDITOR=vim
-export VISUAL=vim
+export EDITOR=nano
+export VISUAL=nano
